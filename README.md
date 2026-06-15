@@ -23,7 +23,6 @@ xuanshu-knowledge-base/
 ├── evolution/      ← 版本进化设计
 │   ├── 设计方案.md              # v5.0 AGI进化方案
 │   └── v4.3_设计方案.md         # v4.3 Thought-Retriever
-└── harvard/        ← 哈佛Dataverse补充（待更新）
 ```
 
 ## 板块分布
